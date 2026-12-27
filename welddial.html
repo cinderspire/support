@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weld Dial - support</title><meta name="description" content="Help for Weld Dial (before version 2: WeldingAmpCalc), the app that shows where to begin at your welding machine.">
+<meta name="robots" content="index,follow">
+<style>
+:root{--page:#e9e6de;--panel:#f7f5ef;--ink:#16191b;--soft:#555c61;--line:#d6d2c7;--hot:#b23a00}
+@media (prefers-color-scheme:dark){:root{--page:#08110e;--panel:#0f1c18;--ink:#e6f3ec;--soft:#9fb5aa;--line:#21332c;--hot:#ffa82e}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 18px 72px}h1{font-size:34px;line-height:1.1;margin:10px 0 6px}h2{font-size:21px;margin:34px 0 10px}
+.soft{color:var(--soft)}a{color:var(--hot)}.bead{height:12px;border-radius:7px;margin:18px 0 22px;background:linear-gradient(90deg,#9aa3a8,#6e86a6 18%,#84709a 34%,#a98b5a 50%,#7a2408 68%,#d9480a 82%,#ffc44a 95%,#fff)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin:9px 0}summary{cursor:pointer;font-weight:650}details p{margin:9px 0 2px}
+</style></head><body><main>
+<h1>Weld Dial</h1><p class="soft">Until version 2.0 its name was WeldingAmpCalc.</p><div class="bead"></div>
+<p>Say how thick the plate is and what is on your machine, and two knobs show where to begin. Turn them, and the drawn weld changes with you.</p>
+
+<h2>Questions</h2>
+<details open><summary>The numbers are different from version 1.0. Why?</summary><p>Because the old ones were not good enough. For many MIG welds version 1.0 set the wire too slow, and its duty cycle guessed more than the plate of a machine says. The new curves run through starting points that makers of wires, rods and machines publish; the list is in the app: Notebook, gear, Where the numbers come from.</p></details>
+<details><summary>I saved cards in version 1.0. Are they gone?</summary><p>No. Your own cards came along into the Notebook, with a note that you should compare them with the new numbers before you weld. Only the examples that the old version brought along are left out.</p></details>
+<details><summary>Can I weld with these settings right away?</summary><p>They are a place to begin, not a welding procedure. Read the label on your wire or rod, weld a test piece, and correct from there. Work that somebody's safety hangs on belongs to a qualified welder with an approved procedure.</p></details>
+<details><summary>My machine shows 1 to 10 or letters, not volts.</summary><p>Add your machine in the Notebook and switch on "Its knobs show steps". When you save a setting that worked, write down where the knobs stood; next time you see both.</p></details>
+<details><summary>How does the duty clock know my machine?</summary><p>It only knows what you type in from its plate: a percent sign and the amps below it, for example 20% at 180 A. Between two such pairs it reckons, beyond them it does not guess.</p></details>
+<details><summary>Inches or millimeters?</summary><p>Notebook, gear, I count in. The app begins with inches in the United States and with millimeters everywhere else.</p></details>
+<details><summary>What does Pro add?</summary><p>As many saved settings, machines and quotes as you like (5, 1 and 1 without it), photos of your beads, the door chart as a page to print, and heat input, carbon equivalent and preheat by EN 1011-2.</p></details>
+<details><summary>I bought Pro and it is not active.</summary><p>Notebook, gear, Restore purchases, with the same Apple Account that bought it. Purchases made in version 1.0 count too.</p></details>
+<details><summary>How do I cancel the subscription?</summary><p>In the Settings of your iPhone or iPad: your name, Subscriptions, Weld Dial. The app has a direct link: Notebook, gear, Manage subscription.</p></details>
+<details><summary>Where is my data?</summary><p>On your phone, nowhere else. There is no account. If you delete the app, the notebook goes with it.</p></details>
+
+<h2>Contact</h2>
+<p>Write to <a href="mailto:support@playtools.top">support@playtools.top</a> and tell us your device, its system version, and what you had set: process, metal, thickness, wire or rod, gas.</p>
+</main></body></html>
